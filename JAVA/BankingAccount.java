@@ -4,7 +4,7 @@ class BankAccount {
     double balance;
     BankAccount(int number, double balance) {
         accountNumber = number;
-        this.balance = balance;
+        this.balance = balance; 
     }
     double calculateFinalBalance() {
         return balance;
